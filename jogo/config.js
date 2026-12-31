@@ -3,7 +3,7 @@
 // Nada aqui publica o jogo. Preencha quando você publicar.
 // ============================================================
 window.SC_CONFIG = {
-  version: "3.2.6-remodelado",
+  version: "3.2.7-sem-botao",
   // URL do servidor gratuito de save na nuvem + ranking.
   // Ex.: "https://sete-coroas.SEU-USUARIO.workers.dev"
   // O código pronto do servidor está na pasta servidor-gratis/ do pacote completo.
