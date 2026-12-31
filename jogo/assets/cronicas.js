@@ -75,6 +75,10 @@ function decorate(){
  app.querySelector('.campaign-banner')?.insertAdjacentHTML('beforeend',`<button class="btn sec" data-extra="story">${icon('book')} <span>${storyLabel()}</span></button>`);
 }
 new MutationObserver(decorate).observe(app,{childList:true});decorate();
+const lojaBtn=document.createElement('button');lojaBtn.id='loja-pix-fixo';lojaBtn.type='button';lojaBtn.textContent='💎 LOJA PIX';lojaBtn.setAttribute('aria-label','Abrir loja Pix com itens pagos');
+lojaBtn.style.cssText='position:fixed;right:14px;bottom:86px;z-index:9999;background:linear-gradient(135deg,#00c853,#00e676);color:#04240f;font-weight:900;font-size:19px;letter-spacing:.5px;border:3px solid #fff;border-radius:999px;padding:14px 22px;box-shadow:0 6px 24px rgba(0,230,118,.55);cursor:pointer';
+lojaBtn.onclick=()=>{document.getElementById('pvp-btn')?.click();let n=0;const t=setInterval(()=>{const b=document.querySelector('[data-a="loja"]');if(b){clearInterval(t);b.click()}else if(++n>40)clearInterval(t)},150)};
+document.body.append(lojaBtn);
 let ctx;
 function chime(){if(!state.sound||!window.AudioContext)return;ctx??=new AudioContext();const osc=ctx.createOscillator(),gain=ctx.createGain();osc.connect(gain).connect(ctx.destination);osc.frequency.value=640;gain.gain.value=.035;gain.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+.45);osc.start();osc.stop(ctx.currentTime+.5)}
 app.addEventListener('click',e=>{const action=e.target.closest('[data-extra]')?.dataset.extra;if(!action)return;app.querySelector('details').open=false;if(action==='story'){chime();render();modal.showModal()}else if(action==='loja'){document.getElementById('pvp-btn')?.click();let n=0;const t=setInterval(()=>{const b=document.querySelector('[data-a="loja"]');if(b){clearInterval(t);b.click()}else if(++n>40)clearInterval(t)},150)}else document.getElementById(action==='hub'?'sc-hub-btn':'pvp-btn')?.click()});
