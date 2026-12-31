@@ -1397,9 +1397,15 @@ const server=http.createServer((req,res)=>{
   fs.stat(file,(err,st)=>{
     if(err||!st.isFile()){ res.writeHead(404,{'Content-Type':'text/plain; charset=utf-8'});
       return res.end('Não encontrado'); }
+    // Habilite o WebSocket local somente quando o próprio servidor entrega o jogo.
+    if(rel==='/config.js') return fs.readFile(file,'utf8',(error,config)=>{
+      if(error){res.writeHead(500);return res.end();}
+      res.writeHead(200,{'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'no-cache'});
+      res.end(config+'\nwindow.SC_CONFIG.pvpSameOrigin=true;\n');
+    });
     const ext=path.extname(file).toLowerCase();
     res.writeHead(200,{ 'Content-Type':MIME[ext]||'application/octet-stream',
-      'Cache-Control': ext==='.html'?'no-cache':'public, max-age=86400' });
+      'Cache-Control': ['.html','.js','.css','.json'].includes(ext)?'no-cache':'public, max-age=86400' });
     fs.createReadStream(file).pipe(res);
   });
 });
