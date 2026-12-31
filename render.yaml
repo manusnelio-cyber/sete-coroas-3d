@@ -1,0 +1,17 @@
+# Sete Coroas 3D — publicação no Render (Blueprint)
+# No Render: New > Blueprint > conecte o repositório com esta pasta.
+services:
+  - type: web
+    name: sete-coroas-pvp
+    runtime: node
+    plan: free
+    buildCommand: echo "sem build - zero dependencias"
+    startCommand: node servidor/server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Cole aqui (no painel do Render) o Access Token da SUA conta Mercado Pago.
+      # É ele que faz o Pix cair na sua conta. Nunca coloque no código nem no chat.
+      - key: MP_ACCESS_TOKEN
+        sync: false

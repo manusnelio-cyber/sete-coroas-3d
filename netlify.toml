@@ -1,0 +1,5 @@
+# Sete Coroas 3D no Netlify (só o jogo/site; o servidor PvP fica no Render).
+# Depois de publicar o servidor, cole o endereço dele em pvpUrl no jogo/config.js.
+[build]
+  publish = "jogo"
+  command = "echo sem build"

@@ -1,0 +1,10 @@
+{
+  "name": "sete-coroas-pvp",
+  "version": "3.0.0",
+  "description": "Sete Coroas 3D — servidor online + PvP 1x1..10x10 (zero dependências)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}

@@ -1,0 +1,1390 @@
+{
+ "almir": {
+  "id": "almir",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "ana": {
+  "id": "ana",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "anselmo": {
+  "id": "anselmo",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "ari": {
+  "id": "ari",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "aurelio": {
+  "id": "aurelio",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "beto": {
+  "id": "beto",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "bruna": {
+  "id": "bruna",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "caim": {
+  "id": "caim",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "cecilia": {
+  "id": "cecilia",
+  "cel": 128,
+  "col": 12,
+  "n": 41,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    20
+   ],
+   "dano": [
+    20,
+    25
+   ],
+   "morte": [
+    25,
+    41
+   ]
+  }
+ },
+ "celia": {
+  "id": "celia",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "dara": {
+  "id": "dara",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "deba": {
+  "id": "deba",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "dede": {
+  "id": "dede",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "elcio": {
+  "id": "elcio",
+  "cel": 128,
+  "col": 12,
+  "n": 44,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    23
+   ],
+   "dano": [
+    23,
+    28
+   ],
+   "morte": [
+    28,
+    44
+   ]
+  }
+ },
+ "fabia": {
+  "id": "fabia",
+  "cel": 128,
+  "col": 12,
+  "n": 43,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    22
+   ],
+   "dano": [
+    22,
+    27
+   ],
+   "morte": [
+    27,
+    43
+   ]
+  }
+ },
+ "galo": {
+  "id": "galo",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "helena": {
+  "id": "helena",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "ines": {
+  "id": "ines",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "iris": {
+  "id": "iris",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "italo": {
+  "id": "italo",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "ivan": {
+  "id": "ivan",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "ivo": {
+  "id": "ivo",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "joca": {
+  "id": "joca",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "kira": {
+  "id": "kira",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "lila": {
+  "id": "lila",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "luna": {
+  "id": "luna",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "marta": {
+  "id": "marta",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "mirna": {
+  "id": "mirna",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "nara": {
+  "id": "nara",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "nieve": {
+  "id": "nieve",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "nil": {
+  "id": "nil",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "nina": {
+  "id": "nina",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "orlando": {
+  "id": "orlando",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "otavio": {
+  "id": "otavio",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "rasga": {
+  "id": "rasga",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "ravina": {
+  "id": "ravina",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "rui": {
+  "id": "rui",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "ruivo": {
+  "id": "ruivo",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "rurik": {
+  "id": "rurik",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "sara": {
+  "id": "sara",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "solange": {
+  "id": "solange",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "sombra": {
+  "id": "sombra",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "teresa": {
+  "id": "teresa",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "tomas": {
+  "id": "tomas",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "vasco": {
+  "id": "vasco",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "item_u_juramento": {
+  "id": "item_u_juramento",
+  "cel": 96,
+  "col": 12,
+  "n": 31,
+  "fps": 5,
+  "anim": {
+   "loop": [
+    0,
+    31
+   ]
+  }
+ },
+ "dragao_rubro": {
+  "id": "dragao_rubro",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "dragao_imperial": {
+  "id": "dragao_imperial",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "lobisomem": {
+  "id": "lobisomem",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "quimera": {
+  "id": "quimera",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "fenix": {
+  "id": "fenix",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "kitsune": {
+  "id": "kitsune",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "fenrir": {
+  "id": "fenrir",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "simurgh": {
+  "id": "simurgh",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "minotauro": {
+  "id": "minotauro",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ },
+ "esfinge": {
+  "id": "esfinge",
+  "cel": 128,
+  "col": 12,
+  "n": 47,
+  "fps": 10,
+  "anim": {
+   "parado": [
+    0,
+    12
+   ],
+   "ataque": [
+    12,
+    24
+   ],
+   "dano": [
+    24,
+    31
+   ],
+   "morte": [
+    31,
+    47
+   ]
+  }
+ }
+}
