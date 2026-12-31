@@ -60,7 +60,7 @@ function decorate(){
  const head=app.querySelector('.site-header');if(!head||head.dataset.done)return;
  head.dataset.done='1';head.querySelector('.wordmark img').outerHTML=icon('crown');
  head.querySelector('nav').insertAdjacentHTML('beforeend','<button class="nav-link" data-extra="pvp">PvP</button><button class="nav-link" data-extra="loja" style="color:#52e39a;font-weight:700">💎 Loja Pix</button>');
- head.querySelector('details nav').insertAdjacentHTML('afterbegin','<button class="nav-link" data-extra="story">Crônicas</button><button class="nav-link" data-extra="hub">Central A+</button>');
+ head.querySelector('details nav').insertAdjacentHTML('afterbegin','<button class="nav-link" data-extra="loja" style="color:#52e39a;font-weight:900;font-size:1.15em">💎 Loja Pix</button><button class="nav-link" data-extra="pvp">PvP</button><button class="nav-link" data-extra="story">Crônicas</button><button class="nav-link" data-extra="hub">Central A+</button>');
  const home=app.querySelector('.opening');
  if(home){
  const campaign=home.querySelector('.primary span').textContent;
