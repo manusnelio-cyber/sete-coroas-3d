@@ -18,7 +18,7 @@ jobs:
           done
           if ls abertura-*.bin >/dev/null 2>&1; then
             mkdir -p jogo
-            cat abertura-01.bin abertura-02.bin abertura-03.bin > jogo/abertura.mp4
+            cat abertura-*.bin > jogo/abertura.mp4
             rm abertura-*.bin
           fi
           ls -la
