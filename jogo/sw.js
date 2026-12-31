@@ -1,5 +1,5 @@
 // Sete Coroas 3D — offline/PWA. Cache versionado; vídeo fica fora do precache.
-const CACHE = 'sete-coroas-v3.2.2-completo';
+const CACHE = 'sete-coroas-v3.2.3-loja-pix';
 const SHELL = ['./','index.html','config.js','assets/unicornio.js','assets/unicornio.css','assets/pvp.js','assets/pvp.css',
   'assets/icones.js','assets/icones.css','assets/index-BBzyJVmJ.js','assets/index-aB7jdpe0.css',
   'assets/model-view-BFVa4sNv.js','manifest.webmanifest','crest.png','art/cover.webp',
