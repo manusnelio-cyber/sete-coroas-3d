@@ -59,7 +59,7 @@ function decorate(){
  }
  const head=app.querySelector('.site-header');if(!head||head.dataset.done)return;
  head.dataset.done='1';head.querySelector('.wordmark img').outerHTML=icon('crown');
- head.querySelector('nav').insertAdjacentHTML('beforeend','<button class="nav-link" data-extra="pvp">PvP</button>');
+ head.querySelector('nav').insertAdjacentHTML('beforeend','<button class="nav-link" data-extra="pvp">PvP</button><button class="nav-link" data-extra="loja" style="color:#52e39a;font-weight:700">💎 Loja Pix</button>');
  head.querySelector('details nav').insertAdjacentHTML('afterbegin','<button class="nav-link" data-extra="story">Crônicas</button><button class="nav-link" data-extra="hub">Central A+</button>');
  const home=app.querySelector('.opening');
  if(home){
@@ -77,7 +77,7 @@ function decorate(){
 new MutationObserver(decorate).observe(app,{childList:true});decorate();
 let ctx;
 function chime(){if(!state.sound||!window.AudioContext)return;ctx??=new AudioContext();const osc=ctx.createOscillator(),gain=ctx.createGain();osc.connect(gain).connect(ctx.destination);osc.frequency.value=640;gain.gain.value=.035;gain.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+.45);osc.start();osc.stop(ctx.currentTime+.5)}
-app.addEventListener('click',e=>{const action=e.target.closest('[data-extra]')?.dataset.extra;if(!action)return;app.querySelector('details').open=false;if(action==='story'){chime();render();modal.showModal()}else document.getElementById(action==='hub'?'sc-hub-btn':'pvp-btn')?.click()});
+app.addEventListener('click',e=>{const action=e.target.closest('[data-extra]')?.dataset.extra;if(!action)return;app.querySelector('details').open=false;if(action==='story'){chime();render();modal.showModal()}else if(action==='loja'){document.getElementById('pvp-btn')?.click();let n=0;const t=setInterval(()=>{const b=document.querySelector('[data-a="loja"]');if(b){clearInterval(t);b.click()}else if(++n>40)clearInterval(t)},150)}else document.getElementById(action==='hub'?'sc-hub-btn':'pvp-btn')?.click()});
 modal.onclose=()=>app.querySelectorAll('[data-extra=story] span').forEach(el=>el.textContent=storyLabel());
 const button=(act,label)=>`<button data-do="${act}">${label}</button>`;
 function render(view='read'){
