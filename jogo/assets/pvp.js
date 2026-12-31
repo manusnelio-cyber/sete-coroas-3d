@@ -158,6 +158,7 @@ const heroName=id=>CREATURES[id]?.nome||NAMES[id]||(id.charAt(0).toUpperCase()+i
 const dist=(a,b)=>Math.abs(a.x-b.x)+Math.abs(a.y-b.y);
 function heroImg(id){
   const c=CREATURES[id];
+  if(window.scRetrato)return window.scRetrato(id,heroClass(id),c?.tipo);
   if(!c) return 'portraits/'+id+'.webp';
   const fant=c.tipo==='fantastica'||c.tipo==='heroi';
   const h=hashStr(id)%360;

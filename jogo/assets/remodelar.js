@@ -2,7 +2,6 @@ import {o as game} from './index-BBzyJVmJ.js';
 const app=document.querySelector('#app');
 const paintings={arena:'cover',serra:'horizon',dunas:'glacier',ponte:'forest',jardim:'forest',nevoa:'glacier',cidadela:'ashes',corredor:'cover',catacumbas:'glacier',abismo:'horizon',pantano:'forest',gelo:'glacier',vulcao:'ashes'};
 const objectives={aniquilar:'Eliminar o time rival',reliquias:'Capturar relíquias',portoes:'Destruir os portões',area:'Controlar a área'};
-const unavailable=new Set(['bento','zafira','yara','vesper','zena']);
 function paint(el,id){el.style.setProperty('--realm',`url(../art/${paintings[id]||'cover'}.webp)`)}
 function roster(){
  for(const card of app.querySelectorAll('.hcard:not([data-portrait])')){
@@ -11,8 +10,7 @@ function roster(){
   card.dataset.portrait=id;card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',hero.nome);
   card.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click()}};
   card.querySelector(':scope > b').textContent=hero.nome;
-  if(unavailable.has(id))continue;
-  const img=new Image();img.alt='';img.loading='lazy';img.className='roster-art';img.src=`portraits/${id}.webp`;
+  const img=new Image();img.alt='';img.loading='lazy';img.className='roster-art';img.src=window.scRetrato(id,hero.cls);
   img.onload=()=>{canvas.hidden=true;img.classList.toggle('bust',img.naturalWidth>=180)};
   img.onerror=()=>img.remove();canvas.after(img);
  }
