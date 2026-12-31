@@ -2,9 +2,8 @@ name: Descompactar jogo
 on:
   push:
     paths:
-      - 'parte1-jogo-servidor.zip'
-      - 'parte2-retratos.zip'
-      - 'parte3-sprites.zip'
+      - 'pacote-*.zip'
+      - 'abertura-*.bin'
 permissions:
   contents: write
 jobs:
@@ -12,11 +11,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Descompactar partes
+      - name: Descompactar pacotes
         run: |
-          for z in parte1-jogo-servidor.zip parte2-retratos.zip parte3-sprites.zip; do
+          for z in pacote-*.zip; do
             if [ -f "$z" ]; then unzip -o "$z"; rm "$z"; fi
           done
+          if ls abertura-*.bin >/dev/null 2>&1; then
+            mkdir -p jogo
+            cat abertura-01.bin abertura-02.bin abertura-03.bin > jogo/abertura.mp4
+            rm abertura-*.bin
+          fi
           ls -la
           ls jogo servidor
       - name: Commitar jogo descompactado
