@@ -442,9 +442,7 @@ function serverWsUrl(){
   const manual=(localStorage.getItem('sc.pvp.serverUrl.v1')||'').trim();
   const cfg=(CFG.pvpUrl||'').trim();
   let base=manual||cfg;
-  if(!base && CFG.pvpSameOrigin===false &&
-     !/(^|\.)onrender\.com$/.test(location.hostname) &&
-     !['localhost','127.0.0.1'].includes(location.hostname)) return '';
+  if(!base && CFG.pvpSameOrigin===false && !/(^|\.)onrender\.com$/.test(location.hostname)) return '';
   if(!base){
     if(/^https?:$/.test(location.protocol) && !/itch\.(io|zone)$/.test(location.hostname) &&
        !/netlify\.app$/.test(location.hostname) && !/github\.io$/.test(location.hostname) &&
@@ -1185,6 +1183,10 @@ function battleHTML(){
       ${st.size}x${st.size} · Rodada ${st.round}/30 ·
       ${S.screen==='end'?'Batalha encerrada':myTurn?`🟢 <b>Sua vez:</b> ${esc(turn.nome)} (${turn.cls}) — ${st.moved?'agora ataque, use habilidade ou defenda':'mova (casas verdes) e/ou ataque (inimigos vermelhos)'}`:
       `⏳ Vez de ${esc(turn?.nome||'…')} do oponente…`}</p>
+    <div class="round-track ${st.round>12?'sudden':''}">
+      <span>${st.round>12?`Morte súbita · +${(st.round-12)*18}% de dano`:st.round===12?'Morte súbita na próxima rodada':'Morte súbita a partir da rodada 13'}</span>
+      <progress aria-label="Rodadas disputadas" value="${st.round}" max="30"></progress>
+    </div>
     <div class="pvp-board" style="grid-template-columns:repeat(${st.cols},1fr)">${cells.join('')}</div>
     ${myTurn?`<div class="pvp-actions">
       <button class="pvp-btn ${S.actionMode==='attack'?'on':'sec'}" data-a="mode-attack">⚔️ Atacar</button>
@@ -1331,10 +1333,14 @@ function apiBase(){
   if(url) return url.replace(/^ws/,'http').replace(/\/pvp$/,'');
   return /^https?:$/.test(location.protocol)?location.origin:'';
 }
+let categoria='Todos';
+const grupos=['Todos','Heróis','Equipamentos','Coroas','Pacotes','Habilidades'];
+function grupo(id){return grupos[/personage/.test(id)?1:id.startsWith('equip_')?2:id.startsWith('coroas_')?3:/^(habilidade|talentos)/.test(id)?5:4]}
 async function carregarLoja(){
   try{
-    const r=await fetch(apiBase()+'/api/loja');
-    S.loja=await r.json();
+    if(!serverWsUrl())throw Error();
+    const r=await fetch(apiBase()+'/api/loja',{cache:'no-store'});
+    const catalogo=await r.json();if(!r.ok||!Array.isArray(catalogo.produtos))throw Error();S.loja=catalogo;
   }catch{ S.loja={pixAtivo:false,produtos:SHOP.map(({id,nome,emoji,preco,desc})=>({id,nome,emoji,preco,desc}))}; }
   render();
 }
@@ -1343,11 +1349,8 @@ function lojaHTML(){
   if(!loja) return '<div class="pvp-card">Carregando loja…</div>';
   const pix=S.pix;
   return `<div class="pvp-card">
-    <h3>💎 Loja Pix — itens mais fortes, personagens premium e habilidades</h3>
-    <p class="pvp-sub">Pagamento via <b>Pix</b>: o dinheiro cai direto na conta do dono do jogo e a
-    entrega é <b>automática</b> assim que o Pix aprova. ${loja.pixAtivo?
-      '<span class="pvp-ok">🟢 Pix ativo</span>':
-      '<span class="pvp-warn">🟡 Pix aguardando o dono ligar a conta Mercado Pago no servidor (veja o guia) — nada é cobrado até lá.</span>'}</p>
+    <p class="pvp-sub">${loja.pixAtivo?'<span class="pvp-ok">Pix disponível · Entrega após confirmação do pagamento.</span>':'<span class="pvp-warn">Catálogo para consulta · Pagamentos indisponíveis no momento.</span>'}</p>
+    <div class="pvp-row">${grupos.map(g=>`<button class="compact" aria-pressed="${g===categoria}" data-grupo="${g}">${g}</button>`).join('')}</div>
     ${pix?`<div style="text-align:center;margin:16px 0">
       <p style="font-size:19px">Pague <b>R$ ${pix.preco.toFixed(2).replace('.',',')}</b> — ${esc(pix.nome)}</p>
       ${pix.qrBase64?`<img alt="QR Code Pix" style="width:min(280px,80vw);border-radius:16px;background:#fff;padding:10px"
@@ -1358,19 +1361,18 @@ function lojaHTML(){
       </div>
       <p class="pvp-sub" id="pix-status">⏳ Aguardando pagamento… a entrega acontece sozinha aqui na tela.</p>
     </div>`:''}
-    <div class="pvp-fases">
-      ${loja.produtos.map(prod=>{
+    <div class="pvp-fases catalogo">
+      ${loja.produtos.filter(p=>categoria==='Todos'||grupo(p.id)===categoria).map(prod=>{
         const jaTem=temCompra(prod.id);
         return `<div class="pvp-fase ${prod.preco>=50?'boss':''}" style="cursor:default">
-          <b>${prod.emoji} ${esc(prod.nome)}</b>
+          <b>${esc(prod.emoji)} ${esc(prod.nome)}</b>
           <small>${esc(prod.desc)}</small>
           <small style="font-size:17px;color:#52e39a"><b>R$ ${prod.preco.toFixed(2).replace('.',',')}</b> no Pix</small>
-          <button class="pvp-btn" style="margin-top:8px;width:100%" data-buy="${prod.id}"
-            ${jaTem?'disabled':''}>${jaTem?'✅ Já é seu':'💎 Comprar no Pix'}</button>
+          <button class="pvp-btn" style="margin-top:8px;width:100%" data-buy="${esc(prod.id)}"
+            ${jaTem||!loja.pixAtivo||pix?'disabled':''}>${jaTem?'Já adquirido':!loja.pixAtivo?'Indisponível':pix?'Pix pendente':'Comprar no Pix'}</button>
         </div>`;}).join('')}
     </div>
-    <p class="pvp-sub">Compra de conteúdo digital entregue na hora. Guarde o comprovante do Pix.
-    Em caso de problema, fale com o dono do jogo informando o horário do pagamento.</p>
+    <p class="pvp-sub">Itens digitais para o modo PvP e expedições. Guarde o comprovante de pagamento.</p>
     <div class="pvp-row"><button class="pvp-btn sec" data-a="lobby">Voltar</button></div>
   </div>`;
 }
@@ -1444,8 +1446,8 @@ function render(){
   else if(S.screen==='clan') body=clanHTML();
   else if(S.screen==='loja') body=lojaHTML();
   root.innerHTML=`<div class="pvp-wrap">
-    <div class="pvp-top"><div><h2>⚔️ Sete Coroas — PvP Online</h2>
-      <p class="pvp-sub">PvP 1x1 até 10x10 com criaturas ✨😈 · 36 Fases Finais PvE · fila ranqueada com Elo</p></div>
+    <div class="pvp-top"><div><h2>${S.screen==='loja'?'Loja Pix · Sete Coroas':'⚔️ Sete Coroas — PvP Online'}</h2>
+      <p class="pvp-sub">${S.screen==='loja'?'Equipamentos, personagens e recursos para suas expedições.':'Batalhas de 1×1 a 10×10 · 36 fases de expedição · Ranking por Elo'}</p></div>
       <button class="pvp-x" data-a="close" aria-label="Fechar PvP">✕</button></div>
     ${body}</div>`;
   const log=$('#pvp-log'); if(log) log.scrollTop=log.scrollHeight;
@@ -1517,6 +1519,7 @@ function wire(){
     else localStorage.removeItem('sc.pvp.habextra.v1');
     render();
   });
+  root.querySelectorAll('[data-grupo]').forEach(b=>b.onclick=()=>{categoria=b.dataset.grupo;render()});
   root.querySelectorAll('[data-buy]').forEach(b=>b.onclick=()=>comprarPix(b.dataset.buy));
   root.querySelectorAll('[data-hero]').forEach(b=>b.onclick=()=>{
     readLobbyInputs();
@@ -1672,6 +1675,10 @@ function init(){
     connect(); render(); };
   document.addEventListener('keydown',e=>{
     if(e.key==='Escape'&&root&&!root.hidden){ root.hidden=true; clearInterval(S.timerInt); }
+  });
+  window.addEventListener('sc:loja',()=>{
+    if(['battle','queue','room'].includes(S.screen)){btn.click();return}
+    root.hidden=false;root.scrollTop=0;S.screen='loja';categoria='Todos';connect();carregarLoja();render();
   });
   // convite por link ?sala=CODIGO&tamanho=N
   const q=new URLSearchParams(location.search);
